@@ -123,3 +123,7 @@ distance for performance.
 Note on memory: geometry counts drop immediately when chunks are unloaded, but the **JS heap** only
 falls once the browser runs a full garbage collection, which it can put off for a while after a
 big spike (such as LOD off in draw-everything mode).
+
+## License
+
+[MIT](LICENSE)

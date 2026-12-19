@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Night City — Open-World Rendering Demo</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="stats" aria-live="off"></div>
+    <div id="mode"></div>
+    <div id="hint">Click to fly · WASD move · Mouse look · <b>H</b> all keys</div>
+    <div id="recfps"></div>
+    <div id="ftbar">
+      <div class="fill"></div>
+      <div class="budget"><span>33 ms · 30 FPS budget</span></div>
+      <div class="value"></div>
+    </div>
+    <div id="help" class="hidden">
+      <div class="title">KEYS</div>
+      <div class="grid">
+        <b>Click</b><span>Capture mouse</span>
+        <b>Mouse</b><span>Look around</span>
+        <b>W A S D</b><span>Fly</span>
+        <b>E / Space</b><span>Rise</span>
+        <b>Q</b><span>Descend</span>
+        <b>Shift</b><span>Fly faster</span>
+        <b>C</b><span>Streaming ↔ draw everything</span>
+        <b>L</b><span>Level of detail on / off</span>
+        <b>V</b><span>Colour by detail level</span>
+        <b>R</b><span>Record mode (clean screen)</span>
+        <b>P</b><span>Auto fly-through (20 s loop)</span>
+        <b>H</b><span>Show / hide this list</span>
+        <b>0</b><span>Reset camera</span>
+        <b>Esc</b><span>Release mouse</span>
+      </div>
+    </div>
+    <div id="loading">
+      <div class="title">NIGHT CITY</div>
+      <div class="sub">Streaming in nearby chunks…</div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
